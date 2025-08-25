@@ -1,0 +1,49 @@
+<!-- status-->
+
+<!-- Sidebar -->
+<!-- Step 1: Input Model -->
+<div id="inputModelStep" class="flex items-center space-x-3 cursor-pointer">
+  <div id="inputModelCircle" class="w-6 h-6 rounded-full border-2 border-gray-300 text-gray-300 flex items-center justify-center font-bold">
+    1
+  </div>
+  <span id="inputModelText" class="font-semibold text-gray-300">
+    Input Model
+  </span>
+</div>
+
+<!-- Step 2: Input Releases -->
+<div id="inputReleaseDateStep" class="flex items-center space-x-3 cursor-pointer">
+    <div id="inputReleasesCircle" class="w-6 h-6 rounded-full border-2 border-gray-300 text-gray-300 flex items-center justify-center font-bold">
+    2
+  </div>
+  <span id="inputReleasesText" class="font-semibold text-gray-300">Input Release Dates
+  </span>
+</div>
+
+<!-- Step 3: Input Ticket -->
+<div class="flex items-center space-x-3 cursor-pointer" id="inputTicketStep">
+    <div id="inputTicketCircle" class="w-6 h-6 rounded-full border-2  border-gray-300 text-gray-300 flex items-center justify-center font-bold">
+    3
+  </div>
+  <span id="inputTicketText" class="font-semibold text-gray-300">Input Ticket</span>
+</div>
+
+<!-- Step 4: Result -->
+<div class="flex items-center space-x-3" id="inputResultStep">
+  <div class="w-6 h-6 rounded-full border-2 flex items-center justify-center font-bold
+              {% if active_step == 'result' %}
+                border-blue-600 text-blue-600
+              {% else %}
+                border-gray-300 text-gray-300
+              {% endif %}">
+    4
+  </div>
+  <span class="font-semibold
+               {% if active_step == 'result' %}
+                 text-blue-600
+               {% else %}
+                 text-gray-300
+               {% endif %}">
+    Result
+  </span>
+</div>

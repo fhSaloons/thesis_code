@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Input Data for ML Model</title>
+  <meta charset="UTF-8">
+  <title>{% block title %}My App{% endblock %}</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 h-screen flex">
+<div id="status" data-status='{"data": null, "model": null, "releases" = null, "ticket": false}'></div>
+
+  <!-- Sidebar -->
+  <aside class="w-64 bg-white shadow-md flex flex-col px-6 py-8">
+    <h1 class="text-xl mb-3 font-bold ">Duration Estimation with ML</h1>
+    <hr id="jsonResponse_line" class="my-6 mb-24 border-gray-400"/>
+    <h3 class="text-xl font-bold mb-3">Steps</h3>
+    <nav class="flex flex-col space-y-4">
+      {% include "sidebar.html" %}
+    </nav>
+  </aside>
+
+  <!-- Main content -->
+  <main class="flex-1 px-10 py-8 overflow-y-auto">
+    {% block content %}{% endblock %}
+  </main>
+
+  <script type="module" src="/static/script_sidebar.js" defer></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

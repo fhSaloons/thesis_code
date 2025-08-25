@@ -1,0 +1,19 @@
+# Data
+catboost*
+uploads/*
+!uploads/.gitkeep
+*.csv
+*.txt
+!requirements.txt
+*.log
+*.json
+
+# Environments
+.env
+venv/
+.venv/
+
+# OS / IDE junk
+.DS_Store
+Thumbs.db
+.idea/
