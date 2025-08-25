@@ -2,14 +2,23 @@
 catboost*
 uploads/*
 !uploads/.gitkeep
+__pycache__/
 *.csv
 *.txt
 !requirements.txt
 *.log
 *.json
+*.pyc
+*.pkl
+*.joblib
+*.h5
+*.zip
+*.tar
+*.gz
 
 # Environments
 .env
+env/
 venv/
 .venv/
 
@@ -17,3 +26,6 @@ venv/
 .DS_Store
 Thumbs.db
 .idea/
+
+# Jupyter
+.ipynb_checkpoints/
